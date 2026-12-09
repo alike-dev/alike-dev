@@ -1,23 +1,238 @@
-# 💫 About Me:
-👯 I’m looking to collaborate on a Python project<br>
-🌱 I’m currently learning Python<br>
-<br>
-⚡ I like learning new technologies.!
+<!-- ==================== HEADER ==================== -->
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/alike-dev) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@AlikeFreelancer) 
+<div align="center">
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=flat&logo=Qt&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=flat&logo=inkscape&logoColor=080A13) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Alike-Dev&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Alike-Dev&theme=aura_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Alike-Dev&theme=aura_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=200&section=header&text=Alejandro%20Sosa&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20%26%20AI%20Automation&descAlignY=58&descSize=17" />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+intelligent+software+solutions;Developing+AI-powered+agents+with+Python;Automating+business+processes+with+AI;Turning+ideas+into+working+software" />
+
+<br/>
+
+<a href="https://alejandrososa.vercel.app/es">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/alike-dev">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://x.com/AlikeFreelancer">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Alike-Dev&icon=3&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- ==================== ABOUT ME ==================== -->
+
+## 👨‍💻 About Me
+
+I'm **Alejandro Sosa**, a Computer Science Engineer and Software Developer passionate about building software solutions that solve real-world problems.
+
+My professional experience includes backend development, financial systems integration, enterprise applications, and software automation.
+
+Currently, I'm focused on developing intelligent solutions that combine Python, Large Language Models (LLMs), and custom tools to automate business processes and workflows.
+
+### What I'm currently focused on
+
+- 🤖 **AI & Automation:** Developing AI agents and custom Python tools for business process automation.
+- 🐍 **Backend Development:** Building robust backend solutions and scalable services with Python.
+- ⚛️ **Frontend Development:** Creating modern and responsive web applications with React.
+- 🔌 **System Integration:** Designing RESTful APIs and integrating external services.
+- 🧠 **AI Engineering:** Exploring LLM providers, tool calling, and modular agent architectures.
+
+I enjoy solving complex problems, exploring emerging technologies, and transforming business requirements into practical software solutions.
+
+**Always learning. Always building.**
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cs,js,ts,cpp,java,html,css" />
+</p>
+
+### Backend & AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=dotnet,python" />
+</p>
+
+`AI Agents` · `LLMs` · `Tool Calling` · `REST APIs` · `Pandas` · `Groq` · `Google Gemini`
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase" />
+</p>
+
+`SQL Server` · `Oracle`
+
+### Tools & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker" />
+</p>
+
+---
+
+<!-- ==================== EXPERIENCE ==================== -->
+
+## 💼 Professional Experience
+
+### AI Automation Developer
+**Current Role**
+
+Developing intelligent solutions to automate business processes and workflows.
+
+- Building AI agents using Python and Large Language Models.
+- Developing custom tools that agents can invoke through tool calling.
+- Integrating LLM providers into automated workflows.
+- Transforming business processes into intelligent software solutions.
+
+### .NET Developer — Ingenius
+**November 2025 – April 2026**
+
+- Maintained and evolved a legacy online tourism reservation platform.
+- Diagnosed and resolved critical production incidents.
+- Optimized SQL Server queries and stored procedures.
+- Improved system stability and service continuity in high-availability environments.
+
+### Backend Developer — ETECSA / Transfermóvil
+**November 2024 – November 2025**
+
+- Led the migration of critical microservices from Python to .NET Framework 4.7.
+- Reduced system errors by 90% and improved database response times by 20%.
+- Designed and implemented RESTful APIs for financial system integrations.
+- Developed integration architecture for an international payment gateway.
+- Refactored legacy systems and optimized endpoints for high-concurrency services.
+
+### Game Developer — CITMATEL
+**July 2024 – October 2024**
+
+- Developed video games using Godot.
+- Participated in project management using agile methodologies.
+
+---
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+### 🤖 StatAgent AI
+
+**Python · Groq · Google Gemini · Pandas · AI Agents**
+
+An extensible Python library for intelligent dataset analysis using statistical and business-oriented tools.
+
+Its AI agent interprets natural language questions, selects appropriate analytical tools, and executes operations locally using Pandas.
+
+**Highlights:**
+- Natural language interaction with datasets.
+- Custom statistical and business analysis tools.
+- Modular architecture designed for multiple LLM providers.
+- Groq integration (fully functional).
+- Google Gemini integration (in development).
+
+---
+
+### 🐍 PokeWrap
+
+**Python · PokéAPI**
+
+A Python library that provides typed domain models for Pokémon data, replacing the need to work directly with raw API dictionaries.
+
+Designed to improve developer experience, code readability, and type safety when consuming Pokémon API responses.
+
+---
+
+### 🌐 Personal Portfolio
+
+**React · Tailwind CSS · Supabase**
+
+A personal portfolio developed from scratch to showcase my professional profile, technical skills, experience, and software projects.
+
+[Visit Portfolio →](https://alejandrososa.vercel.app/es)
+
+---
+
+### 🛍️ Dilis Gift Store
+
+**React · TypeScript · Vite**
+
+A modern landing page developed for a business specializing in handcrafted products.
+
+---
+
+### 🛒 Dilis Online Store
+
+**React · Python**
+
+An e-commerce platform designed for selling handcrafted products online.
+
+---
+
+<!-- ==================== EDUCATION ==================== -->
+
+## 🎓 Education
+
+**Computer Science Engineer**
+
+Universidad de las Ciencias Informáticas (UCI)  
+2020 – 2024
+
+---
+
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alike-Dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" /> -->
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=Alike-Dev&theme=tokyonight&hide_border=true" />
+
+<!-- <br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alike-Dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" /> -->
+
+</div>
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## 🌐 Let's Connect
+
+I'm always interested in connecting with other developers, sharing knowledge, and exploring new technologies.
+
+<div align="center">
+
+<a href="https://alejandrososa.vercel.app/es">
+<img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/alike-dev">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Alike-Dev&style=rounded-square&color=6366F1&label=PROFILE+VIEWS"/>
+
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=100&section=footer"/>
